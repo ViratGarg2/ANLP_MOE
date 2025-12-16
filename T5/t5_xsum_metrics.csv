@@ -1,0 +1,2 @@
+ROUGE-1,ROUGE-2,ROUGE-L,BLEU,BERTScore-F1,CompressionRatio,Extractiveness
+34.863,14.103,27.291,8.002,88.291,0.13,0.81

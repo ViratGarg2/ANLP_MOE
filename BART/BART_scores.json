@@ -1,0 +1,19 @@
+{
+  "model": "facebook/bart-large-xsum",
+  "dataset_size": 11334,
+  "lexical_metrics": {
+    "rouge1": 0.4517,
+    "rouge2": 0.2180,
+    "rougeL": 0.3664,
+    "rougeLsum": 0.3664,
+    "bleu": 0.14624646373397787
+  },
+  "bertscore": {
+    "precision": 0.9162333607673645,
+    "recall": 0.9106428027153015,
+    "f1": 0.9133133292198181
+  },
+  "compression_ratio": 0.09065329302172367,
+  "extractiveness": 0.6752637567794915,
+  "fallback_consistency": 0.6562100854575346
+}

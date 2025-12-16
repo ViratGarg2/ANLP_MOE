@@ -1,0 +1,8 @@
+python Llama/evaluate_llama.py --adapter_model_id ViratGarg/llama32-1b-qlora-xsum-step500 2>&1 | tee evaluation_log.txt
+run using this on a good server
+model link -> https://huggingface.co/ViratGarg/llama32-1b-qlora-xsum-step3500/tree/main
+models are saved at gap of 500 steps in similar format on hugging face account
+wandb link for qlora fine tuning,stopped at 3500 steps because loss was not decreasing.
+https://wandb.ai/gargvirat5-iiit-hyderabad/llama32-qlora-xsum-train-only/runs/2u3hc5b3?nw=nwusergargvirat5
+expected time of trianing for 1 epoch about 16 hourse,fine tuned for about 3 hourse
+
